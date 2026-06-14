@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prudvi Kumar Portfolio</title>
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, sans-serif;
+    }
+
+    body{
+      background:#f4f4f4;
+      color:#333;
+    }
+
+    header{
+      width:100%;
+      background:#111;
+      color:white;
+      padding:20px 80px;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      position:fixed;
+      top:0;
+      z-index:1000;
+    }
+
+    .logo{
+      font-size:32px;
+      font-weight:bold;
+    }
+
+    nav ul{
+      display:flex;
+      list-style:none;
+      gap:30px;
+    }
+
+    nav ul li a{
+      text-decoration:none;
+      color:white;
+      font-size:18px;
+      transition:0.3s;
+    }
+
+    nav ul li a:hover{
+      color:#00bcd4;
+    }
+
+    .hero{
+      width:100%;
+      height:100vh;
+      background:
+      linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+      url('https://images.unsplash.com/photo-1498050108023-c5249f4df085');
+      background-size:cover;
+      background-position:center;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+      color:white;
+      padding:20px;
+    }
+
+    .hero-content h1{
+      font-size:70px;
+      margin-bottom:20px;
+    }
+
+    .hero-content p{
+      font-size:24px;
+      margin-bottom:30px;
+      line-height:1.6;
+    }
+
+    .btn{
+      display:inline-block;
+      padding:15px 35px;
+      background:#00bcd4;
+      color:white;
+      text-decoration:none;
+      border-radius:5px;
+      font-size:20px;
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      background:#0097a7;
+    }
+
+    section{
+      padding:100px 80px;
+    }
+
+    h2{
+      font-size:50px;
+      text-align:center;
+      margin-bottom:50px;
+    }
+
+    .about{
+      background:white;
+      text-align:center;
+    }
+
+    .about-text{
+      max-width:900px;
+      margin:auto;
+    }
+
+    .about-text p{
+      font-size:20px;
+      line-height:1.8;
+      color:#555;
+    }
+
+    .skills{
+      background:#f4f4f4;
+      text-align:center;
+    }
+
+    .skill-container{
+      display:flex;
+      justify-content:center;
+      flex-wrap:wrap;
+      gap:20px;
+    }
+
+    .skill{
+      background:#00bcd4;
+      color:white;
+      padding:20px 35px;
+      border-radius:8px;
+      font-size:22px;
+    }
+
+    .projects{
+      background:white;
+      text-align:center;
+    }
+
+    .project-container{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+      gap:30px;
+    }
+
+    .project-card{
+      background:#f5f5f5;
+      border-radius:10px;
+      overflow:hidden;
+      box-shadow:0 5px 10px rgba(0,0,0,0.1);
+      transition:0.3s;
+    }
+
+    .project-card:hover{
+      transform:translateY(-10px);
+    }
+
+    .project-card img{
+      width:100%;
+      height:220px;
+      object-fit:cover;
+    }
+
+    .project-content{
+      padding:25px;
+    }
+
+    .project-content h3{
+      font-size:28px;
+      margin-bottom:15px;
+    }
+
+    .project-content p{
+      font-size:18px;
+      line-height:1.6;
+      color:#555;
+    }
+
+    .resume{
+      text-align:center;
+      background:#f4f4f4;
+    }
+
+    .contact{
+      text-align:center;
+      background:white;
+    }
+
+    .contact p{
+      font-size:22px;
+      margin:15px 0;
+    }
+
+    footer{
+      background:#111;
+      color:white;
+      text-align:center;
+      padding:25px;
+      font-size:18px;
+    }
+
+    @media(max-width:900px){
+
+      header{
+        flex-direction:column;
+        gap:20px;
+      }
+
+      nav ul{
+        flex-wrap:wrap;
+        justify-content:center;
+      }
+
+      .hero-content h1{
+        font-size:45px;
+      }
+
+      .hero-content p{
+        font-size:20px;
+      }
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <header>
+
+    <div class="logo">My Portfolio</div>
+
+    <nav>
+
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Skills</a></li>
+        <li><a href="#">Projects</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+
+    </nav>
+
+  </header>
+
+  <section class="hero">
+
+    <div class="hero-content">
+
+      <h1>Prudvi Kumar</h1>
+
+      <p>
+        Web Developer | Programmer | Designer
+      </p>
+
+      <a href="#" class="btn">Hire Me</a>
+
+    </div>
+
+  </section>
+
+  <section class="about">
+
+    <div class="about-text">
+
+      <h2>About Me</h2>
+
+      <p>
+        Hello! I am Prudvi Kumar, a passionate web developer with skills
+        in HTML, CSS, JavaScript, and programming. I enjoy creating
+        responsive and user-friendly websites with modern designs.
+      </p>
+
+    </div>
+
+  </section>
+
+  <section class="skills">
+
+    <h2>My Skills</h2>
+
+    <div class="skill-container">
+
+      <div class="skill">HTML</div>
+      <div class="skill">CSS</div>
+      <div class="skill">JavaScript</div>
+      <div class="skill">Python</div>
+      <div class="skill">Java</div>
+      <div class="skill">Web Design</div>
+
+    </div>
+
+  </section>
+
+  <section class="projects">
+
+    <h2>My Projects</h2>
+
+    <div class="project-container">
+
+      <div class="project-card">
+
+        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085" alt="project">
+
+        <div class="project-content">
+
+          <h3>Portfolio Website</h3>
+
+          <p>
+            A modern responsive portfolio website built using HTML and CSS.
+          </p>
+
+        </div>
+
+      </div>
+
+      <div class="project-card">
+
+        <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c" alt="project">
+
+        <div class="project-content">
+
+          <h3>Calculator App</h3>
+
+          <p>
+            A simple calculator application using HTML, CSS, and JavaScript.
+          </p>
+
+        </div>
+
+      </div>
+
+      <div class="project-card">
+
+        <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4" alt="project">
+
+        <div class="project-content">
+
+          <h3>Landing Page</h3>
+
+          <p>
+            A creative and responsive landing page design with modern UI.
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <section class="resume">
+
+    <h2>Resume</h2>
+
+    <a href="PrudviKumar_Resume.pdf" class="btn" download>
+      Download Resume
+    </a>
+
+  </section>
+
+  <section class="contact">
+
+    <h2>Contact Me</h2>
+
+    <p>Email: prudvikumar@gmail.com</p>
+
+    <p>Phone: +91 9999955555</p>
+
+  </section>
+
+  <footer>
+
+    <p>
+      © 2026 Prudvi Kumar Portfolio | All Rights Reserved
+    </p>
+
+  </footer>
+
+</body>
+</html>
